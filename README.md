@@ -1,6 +1,6 @@
 # Does Anti-Sycophancy Steering Transfer to a Distilled Student?
 
-Experiment code for our CMPSC 292F course report (UCSB, Fall 2026).
+Experiment code for our CMPSC 292F course report.
 
 We study whether a small language model can use a steering vector learned in its teacher to resist misleading user hints. We extract an anti-sycophancy direction from Qwen2.5-14B-Instruct, map it into a 3B student's activation space with a ridge map fitted on ordinary text, and compare transfer efficiency for the same 3B checkpoint before and after distillation.
 
