@@ -1,0 +1,12 @@
+torch>=2.1
+transformers>=4.45
+accelerate>=0.30
+datasets>=2.18
+numpy
+matplotlib
+tqdm
+# optional: only needed to score IFEval (scripts/08_eval_ifeval.py)
+# lm-eval>=0.4.4
+# optional: LoRA distillation (--lora-rank) and a 4-bit teacher (--teacher-quant)
+# peft
+# bitsandbytes
